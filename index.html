@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tacos Suaves</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:#f8f4e8;
+}
+
+header{
+    background:#b22222;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+nav{
+    background:#8b0000;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+.hero{
+    background:url('https://images.unsplash.com/photo-1565299585323-38174c4a6471?w=1200')
+    center/cover;
+    height:400px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    text-shadow:2px 2px 5px black;
+}
+
+.hero h2{
+    font-size:50px;
+}
+
+.contenedor{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    padding:40px 0;
+}
+
+.tarjetas{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+    justify-content:center;
+}
+
+.tarjeta{
+    background:white;
+    width:300px;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 4px 10px rgba(0,0,0,.2);
+}
+
+.tarjeta img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.tarjeta h3{
+    color:#b22222;
+    padding:15px;
+}
+
+.tarjeta p{
+    padding:0 15px 15px;
+}
+
+.boton{
+    display:block;
+    width:150px;
+    margin:20px auto;
+    text-align:center;
+    background:#b22222;
+    color:white;
+    padding:10px;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+footer{
+    background:#8b0000;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>🌮 TACOS "CUQUI"🌮</h1>
+    <p>Con sabor mexicano.</p>
+</header>
+
+<nav>
+    <a href="#">Inicio</a>
+    <a href="#">Menú</a>
+    <a href="#">Promociones</a>
+    <a href="#">Contacto</a>
+</nav>
+
+<section class="hero">
+    <h2>¡Los Favoritos de Todos!</h2>
+</section>
+
+<div class="contenedor">
+
+    <div class="tarjetas">
+
+        <div class="tarjeta">
+            <img src="milanea.jpg" alt="">
+            <h3>milanesa</h3>
+            <p>milanesa crocande con frijol refrito.</p>
+        </div>
+
+        <div class="tarjeta">
+            <img src="salsa de nopales.jpg" alt="">
+            <h3>salsa de nopales</h3>
+            <p>salsa de nopales con un huevo al comal,una excelente combinacion.</p>
+        </div>
+
+        <div class="tarjeta">
+            <img src="chicharron en sala.jpg" alt="">
+            <h3>chicharron en salsa verde </h3>
+            <p>un rico guisado y mexicano.</p>
+        </div>
+
+        <div class="tarjeta">
+            <img src="img/brocoli.jpg" alt="">
+            <h3>brocoli capeado</h3>
+            <p>lleva arroz con un delicioso brocoli capeado.</p>
+        </div> 
+
+        <div class="tarjeta">
+            <img src="img/nopales.jpg" alt="">
+            <h3>chorizo con nopales</h3>
+            <p>nopales con chorizo una riquisima combinacion.</p>
+        </div>
+
+    </div>
+
+    <a href="#" class="boton">Ver Menú</a>
+
+</div>
+
+<footer>
+    <p>© 2026 culrura digital 2| Ayala Rosario Uziel</p>
+</footer>
+
+</body>
+</html>
